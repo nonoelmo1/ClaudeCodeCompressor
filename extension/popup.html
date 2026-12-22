@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<style>
+  body{margin:0;width:300px;padding:14px;font:13px/1.45 system-ui,sans-serif;background:#1f1e1d;color:#f0eee6}
+  h1{font-size:14px;margin:0 0 10px}.row{display:flex;align-items:center;gap:8px;margin:8px 0}
+  .dot{width:9px;height:9px;border-radius:50%;background:#888;flex:none}.ok{background:#4caf7d}.bad{background:#e5534b}
+  small{opacity:.65;display:block}select,button{font:inherit;color:inherit;background:#2b2a28;border:1px solid #fff2;border-radius:8px;padding:5px 8px}
+  button{cursor:pointer}label{opacity:.8}.sp{flex:1}.last{margin-top:12px}.last div{opacity:.8;word-break:break-word;margin:3px 0 6px}
+</style>
+<h1>Claude Auto-Compress</h1>
+<div class="row"><span class="dot" id="dot"></span><b id="status">…</b></div>
+<small id="info"></small>
+<div class="row"><label id="lblOn"></label><span class="sp"></span><input type="checkbox" id="on"></div>
+<div class="row"><label id="lblLang"></label><span class="sp"></span><select id="lang"></select></div>
+<div class="last"><label id="lblLast"></label><div id="last"></div><button id="report"></button></div>
+<script src="popup.js"></script>

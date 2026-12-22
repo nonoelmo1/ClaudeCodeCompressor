@@ -1,0 +1,18 @@
+{
+  "name": "claude-auto-compress",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Browser extension: auto-compress too-large media before uploading to Claude",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@mediabunny/aac-encoder": "^1.66.8",
+    "@mediabunny/mp3-encoder": "^1.66.8",
+    "mediabunny": "^1.66.8"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
