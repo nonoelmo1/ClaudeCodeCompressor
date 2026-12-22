@@ -2,7 +2,7 @@
 
 # Claude Auto-Compress
 
-**⚠️ this sh\*t's 100% AI ⚠️**
+**this sh\*t's 100% AI**
 
 Too big for Claude? Not anymore.<br>
 A browser extension that shrinks videos, audio and images under Claude's 30 MB upload limit, automatically.
